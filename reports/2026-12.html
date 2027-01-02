@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月 HP運用月次レポート｜株式会社コモンウェルスエンジニアーズ様</title>
+<style>
+  :root {
+    --navy: #1e3a8a; --navy-dark: #15295e; --navy-deep: #0f2155; --navy-light: #3a5cb8;
+    --accent-blue: #4a7cd8; --accent-light: #7aa3ec;
+    --green: #2ea66a; --green-bg: #e6f6ee;
+    --orange: #e89a2c; --orange-bg: #fff6e3;
+    --red: #d04040; --red-bg: #fceaea;
+    --purple: #6d5dd3; --gray: #5c6478; --gray-light: #9aa2b1;
+    --line: #e1e5ee; --bg: #eef1f7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic", sans-serif; background: var(--bg); color: #2d3344; line-height: 1.7; }
+  .slide { width: 100%; max-width: 1280px; aspect-ratio: 16 / 9; margin: 24px auto; background: #fff; box-shadow: 0 4px 24px rgba(15,33,85,0.12); border-radius: 6px; overflow: hidden; position: relative; display: flex; flex-direction: column; }
+  .slide-footer { position: absolute; bottom: 16px; left: 32px; right: 32px; display: flex; justify-content: space-between; font-size: 11px; color: var(--gray-light); }
+  .cover { background: radial-gradient(circle at 88% 25%, rgba(255,255,255,0.06) 0%, transparent 45%), radial-gradient(circle at 10% 90%, rgba(255,255,255,0.05) 0%, transparent 40%), linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 60%, var(--navy-light) 100%); color: #fff; display: flex; align-items: center; justify-content: center; text-align: center; padding: 48px; position: relative; }
+  .cover::before { content: ""; position: absolute; right: -140px; top: -140px; width: 420px; height: 420px; border-radius: 50%; background: rgba(255,255,255,0.04); }
+  .cover::after { content: ""; position: absolute; left: -80px; bottom: -80px; width: 280px; height: 280px; border-radius: 50%; background: rgba(255,255,255,0.03); }
+  .cover-inner { position: relative; z-index: 1; max-width: 900px; }
+  .cover-tag { display: inline-flex; gap: 0; align-items: center; margin-bottom: 40px; font-size: 13px; letter-spacing: 0.08em; }
+  .cover-tag .t1 { background: var(--accent-blue); color: #fff; padding: 6px 16px; font-weight: bold; font-size: 13px; }
+  .cover-tag .t2 { background: rgba(255,255,255,0.15); padding: 6px 16px; color: #fff; font-size: 12px; letter-spacing: 0.12em; }
+  .cover h1 { font-size: 54px; font-weight: 700; line-height: 1.4; margin: 0 0 12px; letter-spacing: 0.02em; }
+  .cover h1 .sub-title { display: block; color: var(--accent-light); font-size: 44px; margin-top: 8px; }
+  .cover-divider { width: 100px; height: 2px; background: rgba(255,255,255,0.5); margin: 40px auto; }
+  .cover-client { font-size: 22px; opacity: 0.95; }
+  .cover-meta { position: absolute; bottom: 48px; left: 48px; right: 48px; display: flex; gap: 48px; justify-content: center; color: rgba(255,255,255,0.85); font-size: 13px; }
+  .cover-meta .item { display: flex; align-items: center; gap: 12px; }
+  .cover-meta .icon { width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.12); display: flex; align-items: center; justify-content: center; font-size: 16px; }
+  .cover-meta .lbl { display: block; font-size: 11px; opacity: 0.7; }
+  .cover-meta .val { font-size: 14px; font-weight: 600; color: #fff; }
+  .cover-brand { position: absolute; bottom: 32px; right: 48px; font-size: 11px; color: rgba(255,255,255,0.6); text-align: right; line-height: 1.4; }
+  .cover-brand strong { color: #fff; font-size: 12px; }
+  .content-slide { padding: 0; background: #fff; }
+  .slide-head { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%); color: #fff; padding: 24px 48px 22px; display: flex; justify-content: space-between; align-items: center; position: relative; }
+  .slide-head::after { content: ""; position: absolute; right: 0; top: 0; bottom: 0; width: 200px; background: linear-gradient(135deg, transparent 0%, rgba(255,255,255,0.06) 100%); clip-path: polygon(100% 0, 0 0, 100% 100%); }
+  .slide-head h2 { margin: 0; font-size: 24px; font-weight: 700; padding-left: 16px; border-left: 5px solid #fff; line-height: 1.4; z-index: 1; position: relative; }
+  .slide-head .head-r { font-size: 12px; opacity: 0.85; z-index: 1; position: relative; }
+  .slide-body { padding: 28px 48px; flex: 1; }
+  .data-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+  .data-card { background: #fff; border-radius: 10px; padding: 16px 18px; border-top: 4px solid var(--navy); box-shadow: 0 1px 6px rgba(15,33,85,0.05); }
+  .data-card.good { border-top-color: var(--green); }
+  .data-card.watch { border-top-color: var(--orange); }
+  .data-card.bad { border-top-color: var(--red); }
+  .data-card .lbl { font-size: 11px; color: var(--gray); letter-spacing: 0.05em; }
+  .data-card .num { font-size: 30px; font-weight: 700; color: var(--navy); line-height: 1.1; margin: 6px 0 4px; }
+  .data-card.good .num { color: var(--green); }
+  .data-card.watch .num { color: var(--orange); }
+  .data-card.bad .num { color: var(--red); }
+  .data-card .delta { font-size: 11px; color: var(--gray); line-height: 1.5; }
+  .data-card .delta strong.up { color: var(--green); }
+  .data-card .delta strong.down { color: var(--red); }
+  .channel-block { background: #f4f6fc; border-radius: 10px; padding: 18px 22px; }
+  .channel-block h4 { font-size: 13px; color: var(--navy); margin: 0 0 14px; letter-spacing: 0.05em; }
+  .ch-row { display: grid; grid-template-columns: 120px 1fr 80px; gap: 10px; align-items: center; padding: 6px 0; }
+  .ch-row .name { font-size: 12px; font-weight: 600; color: #2d3344; }
+  .ch-row .bar-wrap { background: #fff; border-radius: 4px; overflow: hidden; height: 16px; position: relative; }
+  .ch-row .bar { background: linear-gradient(90deg, var(--navy) 0%, var(--navy-light) 100%); height: 100%; border-radius: 4px; }
+  .ch-row .bar.organic { background: linear-gradient(90deg, var(--green) 0%, #58c789 100%); }
+  .ch-row .bar.direct { background: linear-gradient(90deg, var(--navy) 0%, var(--navy-light) 100%); }
+  .ch-row .bar.referral { background: linear-gradient(90deg, var(--purple) 0%, #9b8de8 100%); }
+  .ch-row .bar.unassigned { background: linear-gradient(90deg, var(--gray) 0%, var(--gray-light) 100%); }
+  .ch-row .val { font-size: 12px; font-weight: 700; color: var(--navy); text-align: right; }
+  .ch-row .val .delta { font-size: 10px; color: var(--gray); font-weight: 500; display: block; }
+  .ch-row .val .delta.up { color: var(--green); }
+  .ch-row .val .delta.down { color: var(--red); }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .col-title { font-size: 18px; font-weight: 700; display: flex; align-items: center; gap: 10px; padding-bottom: 10px; margin-bottom: 16px; }
+  .col-title.good { color: var(--green); border-bottom: 2px solid var(--green); }
+  .col-title.watch { color: var(--orange); border-bottom: 2px solid var(--orange); }
+  .col-title .ic { width: 28px; height: 28px; border-radius: 50%; background: var(--green-bg); display: inline-flex; align-items: center; justify-content: center; font-size: 14px; }
+  .col-title.watch .ic { background: var(--orange-bg); }
+  .h-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; border-left: 4px solid var(--green); box-shadow: 0 1px 4px rgba(15,33,85,0.04); display: flex; align-items: flex-start; gap: 14px; }
+  .h-card.watch { border-left-color: var(--orange); }
+  .h-card .icon-wrap { width: 38px; height: 38px; border-radius: 50%; background: var(--green-bg); flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+  .h-card.watch .icon-wrap { background: var(--orange-bg); }
+  .h-card .body { flex: 1; }
+  .h-card .h-lbl { font-size: 13px; font-weight: 700; color: #2d3344; margin-bottom: 2px; }
+  .h-card .h-num { font-size: 20px; font-weight: 700; line-height: 1.2; }
+  .h-card .h-num .from { color: var(--gray-light); font-weight: 500; font-size: 14px; }
+  .h-card .h-num .arrow { color: var(--gray-light); font-weight: 500; margin: 0 4px; }
+  .h-card .h-num .to { color: var(--green); }
+  .h-card.watch .h-num .to { color: var(--orange); }
+  .h-card .h-sub { font-size: 11px; color: var(--gray); margin-top: 4px; }
+  .data-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 12px; }
+  .data-table th { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%); color: #fff; padding: 10px 12px; text-align: left; font-size: 11px; font-weight: 700; letter-spacing: 0.05em; }
+  .data-table td { padding: 9px 12px; border-bottom: 1px solid var(--line); color: #2d3344; }
+  .data-table tr:last-child td { border-bottom: none; }
+  .data-table tr:nth-child(even) td { background: #fafbfd; }
+  .data-table .num-cell { text-align: right; font-weight: 600; }
+  .data-table .path { font-family: ui-monospace, Menlo, monospace; font-size: 11px; color: var(--navy); }
+  .data-table .up { color: var(--green); font-weight: 700; }
+  .data-table .down { color: var(--red); font-weight: 700; }
+  .action-row.big { margin-top: 36px; gap: 24px; }
+  .action-row.big .action-card { padding: 30px 26px 28px; min-height: 360px; }
+  .action-row.big .action-card .num-badge { width: 40px; height: 40px; font-size: 18px; top: -18px; left: 22px; }
+  .action-row.big .action-card .tag { font-size: 13px; padding: 4px 12px; margin-top: 14px; margin-bottom: 12px; }
+  .action-row.big .action-card .title { font-size: 21px; margin-bottom: 18px; line-height: 1.55; }
+  .action-row.big .action-card ul { font-size: 16px; line-height: 1.85; padding-left: 22px; }
+  .action-row.big .action-card ul li { margin-bottom: 12px; }
+  .path-s { font-family: ui-monospace, Menlo, monospace; font-size: 10px; color: var(--gray-light); margin-left: 6px; }
+  .slide.tight .slide-body { padding: 18px 48px 46px; }
+  .slide.tight .insight { padding: 9px 16px; margin-bottom: 10px; }
+  .slide.tight .col-title { padding-bottom: 6px; margin-bottom: 8px; font-size: 16px; }
+  .slide.tight .data-table th { padding: 6px 10px; }
+  .slide.tight .data-table td { padding: 5px 10px; }
+  .slide.tight .h-card { padding: 10px 14px; margin-bottom: 8px; }
+  .action-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 14px; }
+  .action-card { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 18px 18px 14px; box-shadow: 0 1px 6px rgba(15,33,85,0.04); position: relative; border-top: 4px solid var(--navy); }
+  .action-card.recruit { border-top-color: var(--accent-blue); }
+  .action-card.content { border-top-color: var(--green); }
+  .action-card .num-badge { position: absolute; top: -12px; left: 16px; width: 28px; height: 28px; border-radius: 50%; background: var(--navy); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 700; }
+  .action-card.recruit .num-badge { background: var(--accent-blue); }
+  .action-card.content .num-badge { background: var(--green); }
+  .action-card .tag { display: inline-block; font-size: 10px; padding: 2px 8px; border-radius: 3px; background: #f4f6fc; color: var(--navy); margin-top: 8px; margin-bottom: 6px; font-weight: 700; }
+  .action-card.recruit .tag { background: #e8efff; color: var(--accent-blue); }
+  .action-card.content .tag { background: var(--green-bg); color: var(--green); }
+  .action-card .title { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 8px; line-height: 1.5; }
+  .action-card ul { padding-left: 18px; margin: 0; font-size: 11.5px; line-height: 1.7; color: #2d3344; }
+  .action-card ul li { margin-bottom: 4px; }
+  .insight { background: var(--green-bg); border-radius: 10px; padding: 14px 18px; margin-bottom: 18px; border-left: 5px solid var(--green); display: flex; align-items: center; gap: 12px; }
+  .insight.watch { background: var(--orange-bg); border-left-color: var(--orange); }
+  .insight.bad { background: var(--red-bg); border-left-color: var(--red); }
+  .insight .ic { font-size: 22px; }
+  .insight .txt { font-size: 13px; line-height: 1.7; }
+  .insight .txt strong { color: var(--green); }
+  .insight.watch .txt strong { color: var(--orange); }
+  .insight.bad .txt strong { color: var(--red); }
+  .closing { background: linear-gradient(135deg, var(--navy-deep) 0%, var(--navy) 100%); color: #fff; text-align: center; padding: 60px 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .closing h2 { font-size: 36px; font-weight: 700; margin: 0 0 16px; line-height: 1.4; }
+  .closing .accent { color: var(--accent-light); }
+  .closing .lead { font-size: 16px; opacity: 0.9; max-width: 700px; margin: 0 auto 24px; line-height: 1.8; }
+  .closing .signoff { margin-top: 24px; font-size: 13px; color: rgba(255,255,255,0.7); line-height: 1.7; }
+  .closing .signoff strong { color: #fff; font-size: 14px; }
+  @media (min-width: 901px) {
+    .slide { width: 1280px; height: 720px; aspect-ratio: auto; }
+  }
+  @media (max-width: 900px) {
+    .slide { aspect-ratio: auto; height: auto; }
+    .slide-footer { position: static; padding: 8px 18px 14px; margin-top: auto; }
+    .cover h1 { font-size: 32px; }
+    .cover h1 .sub-title { font-size: 24px; }
+    .cover-meta { position: static; padding-top: 24px; flex-direction: column; align-items: center; gap: 12px; }
+    .cover-brand { display: none; }
+    .two-col, .data-row, .action-row { grid-template-columns: 1fr; }
+    .slide-body { padding: 22px 18px; }
+    .slide-head { padding: 18px 22px; }
+    .slide-head h2 { font-size: 18px; }
+  }
+  .data-table .num-cell{white-space:nowrap}
+  .data-table.pr td.num-cell,.data-table.pr th.num-cell{text-align:left;white-space:normal;font-weight:500}
+  .action-row.s7{margin-top:26px} .action-row.s7 .action-card{padding:20px 18px 14px} .action-row.s7 .title{font-size:16px} .action-row.s7 ul{font-size:13px;line-height:1.75}
+  h1,h2,.title,.h-lbl{text-wrap:balance}
+  @media (max-width:900px){.two-col>*{min-width:0}.data-table th.num-cell{white-space:normal}.data-table.wr td.num-cell{white-space:normal}.head-r{display:none}.slide-footer span:last-child{white-space:nowrap}.slide.tight .slide-body{padding:18px}.data-table td,.data-table th{padding:6px 7px!important;font-size:11px}.path-s{display:block;margin-left:0}.cover{padding:48px 18px}.cover-client{font-size:17px}.closing{padding:48px 20px}.closing h2{font-size:21px}.closing .lead{font-size:14px;text-align:left}.action-row{gap:28px}.ch-row{grid-template-columns:104px 1fr 56px}}
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1 : COVER -->
+<div class="slide cover">
+  <div class="cover-inner">
+    <div class="cover-tag">
+      <span class="t1">Monthly Report</span>
+      <span class="t2">HP OPERATION</span>
+    </div>
+    <h1>
+      2026年12月
+      <span class="sub-title">HP運用月次レポート</span>
+    </h1>
+    <div class="cover-divider"></div>
+    <div class="cover-client">株式会社コモンウェルスエンジニアーズ様</div>
+  </div>
+  <div class="cover-meta">
+    <div class="item">
+      <div class="icon">📅</div>
+      <div>
+        <span class="lbl">対象期間</span>
+        <span class="val">2026/12/1 〜 2026/12/31</span>
+      </div>
+    </div>
+    <div class="item">
+      <div class="icon">🌐</div>
+      <div>
+        <span class="lbl">対象サイト</span>
+        <span class="val">cectokyo.com</span>
+      </div>
+    </div>
+  </div>
+  <div class="cover-brand">
+    <strong>株式会社 斗（hishaku）</strong><br>
+    HP運用パートナー
+  </div>
+</div>
+
+<div class="slide content-slide">
+  <div class="slide-head"><h2>全体数値サマリー</h2><div class="head-r">2026年12月 HP運用月次レポート</div></div>
+  <div class="slide-body"><div class="insight watch"><div class="ic">📊</div><div class="txt">訪問数は<strong>881件（前月844件）</strong>、うち国内は<strong>576件（前月668件・−13.8%）</strong>でした。検索からのクリックは<strong>183→116回（−36.6%）</strong>、フォーム送信は<strong>45→29件（−35.6%）</strong>と、どちらも前月を下回りました。</div></div><div class="data-row"><div class="data-card watch"><div class="lbl">訪問数（セッション）</div><div class="num">881</div><div class="delta">前月 844 ／ +4.4%（増加は海外分）<br>うち国内 576（前月668・<strong class="down">−13.8%</strong>）</div></div><div class="data-card"><div class="lbl">ページビュー</div><div class="num">1,867</div><div class="delta">前月 1,775 ／ <strong class="up">+5.2%</strong><br>うち国内 1,491（前月1,513・<strong class="down">−1.5%</strong>）</div></div><div class="data-card watch"><div class="lbl">問い合わせ（受信記録・重複除く）</div><div class="num">36件</div><div class="delta">前月 46件 ／ <strong class="down">−21.7%</strong><br>Googleの計測では 29件（前月45件・<strong class="down">−35.6%</strong>）</div></div><div class="data-card watch"><div class="lbl">フォーム開始数</div><div class="num">135件</div><div class="delta">前月 146件 ／ <strong class="down">−7.5%</strong></div></div></div><div class="data-row"><div class="data-card watch"><div class="lbl">検索からのクリック数</div><div class="num">116回</div><div class="delta">前月 183回 ／ <strong class="down">−36.6%</strong></div></div><div class="data-card watch"><div class="lbl">検索結果に表示された回数</div><div class="num">2,343回</div><div class="delta">前月 2,680回 ／ <strong class="down">−12.6%</strong></div></div><div class="data-card watch"><div class="lbl">表示されたうちクリックされた割合</div><div class="num">5.0%</div><div class="delta">前月 6.8% ／ <strong class="down">−1.9pt</strong></div></div><div class="data-card"><div class="lbl">検索結果での平均順位（小さいほど上位）</div><div class="num">9.9位</div><div class="delta">前月 10.2位 ／ <strong class="up">0.3位改善</strong></div></div></div><div style="font-size:11px;color:var(--gray);line-height:1.6;">※ 問い合わせ36件は、フォームの受信記録37件から重複1件を除いた件数です（お問い合わせ35件・採用エントリー1件）。送信者名とドメインから見て、4件は営業・勧誘と見られ、残り32件は判別できていません。本文は確認していません。迷惑メールとゴミ箱の記録は含みません。<br>※ 訪問数とページの閲覧数は、自動アクセスとみられる訪問を除いて集計しています。前月の数字も同じ方法で計算し直したため、11月レポートの掲載値（訪問数922件など）とは異なります。<br>※ 「フォーム送信」は、Googleアナリティクスが計測した送信の回数（contactイベント）です。営業のご連絡も含まれるため、実際の受信記録とは件数が異なります。「フォーム開始」には、サイト内検索などの入力も含まれます。お問い合わせページだけで見ると124→102件です。<br>※ 数値は2027年1月2日に取得しました。検索の数値は、後日わずかに更新される場合があります。平均順位は、表示回数で重みづけして計算しています。</div></div>
+  <div class="slide-footer"><span>株式会社コモンウェルスエンジニアーズ様 2026年12月 HP運用月次レポート</span><span>2 / 8</span></div>
+</div>
+<div class="slide content-slide tight">
+  <div class="slide-head"><h2>流入チャネル分析</h2><div class="head-r">2026年12月 HP運用月次レポート</div></div>
+  <div class="slide-body"><div class="insight watch"><div class="ic">📊</div><div class="txt">直接アクセスは<strong>431→533件（+102）</strong>に増えましたが、増えたのはフランス・シンガポール・ドイツ・英国など海外からの訪問です。<strong>国内の直接アクセスは292→271件</strong>でした。自然検索は<strong>369→301件（−68）</strong>と減り、国内の訪問が減った主な理由になっています。</div></div><div class="two-col"><div><div class="channel-block"><h4>チャネル別の訪問数（12月 / 前月比）</h4><div class="ch-row"><div class="name">直接アクセス</div><div class="bar-wrap"><div class="bar direct" style="width:100.0%"></div></div><div class="val">533<span class="delta up">+102</span></div></div><div class="ch-row"><div class="name">自然検索</div><div class="bar-wrap"><div class="bar organic" style="width:56.5%"></div></div><div class="val">301<span class="delta down">−68</span></div></div><div class="ch-row"><div class="name">AIアシスタント経由</div><div class="bar-wrap"><div class="bar unassigned" style="width:3.9%"></div></div><div class="val">21<span class="delta down">−1</span></div></div><div class="ch-row"><div class="name">他サイト経由</div><div class="bar-wrap"><div class="bar referral" style="width:3.9%"></div></div><div class="val">21<span class="delta up">+2</span></div></div><div class="ch-row"><div class="name">SNS経由</div><div class="bar-wrap"><div class="bar referral" style="width:0.4%"></div></div><div class="val">1<span class="delta ">±0</span></div></div><div class="ch-row"><div class="name">分類できないもの</div><div class="bar-wrap"><div class="bar unassigned" style="width:0.8%"></div></div><div class="val">4<span class="delta ">+4</span></div></div></div><div style="font-size:11px;color:var(--gray);line-height:1.6;margin-top:10px;">※ 12月の合計は881件で、全体の訪問数と一致します。11月の合計は842件で、全体の844件とは重複計測による2件の差があります。</div></div><div><div class="col-title good"><span class="ic">🗾</span>国内からの訪問だけで見た場合</div><table class="data-table"><thead><tr><th>チャネル</th><th class=num-cell>11月</th><th class=num-cell>12月</th><th class=num-cell>増減</th></tr></thead><tbody><tr><td>自然検索</td><td class=num-cell>350</td><td class=num-cell>274</td><td class=num-cell>−76</td></tr><tr><td>直接アクセス</td><td class=num-cell>292</td><td class=num-cell>271</td><td class=num-cell>−21</td></tr><tr><td>他サイト経由</td><td class=num-cell>14</td><td class=num-cell>21</td><td class=num-cell>+7</td></tr><tr><td>AIアシスタント経由</td><td class=num-cell>9</td><td class=num-cell>10</td><td class=num-cell>+1</td></tr></tbody></table><div class="col-title good" style="margin-top:18px;"><span class="ic">📩</span>フォームの動き（Googleの計測）</div><table class="data-table"><thead><tr><th>チャネル</th><th class=num-cell>フォーム開始（11月→12月）</th><th class=num-cell>フォーム送信（11月→12月）</th></tr></thead><tbody><tr><td>直接アクセス</td><td class=num-cell>113 → 93</td><td class=num-cell>26 → 18</td></tr><tr><td>自然検索</td><td class=num-cell>17 → 22</td><td class=num-cell>10 → 9</td></tr><tr><td>AIアシスタント経由</td><td class=num-cell>8 → 3</td><td class=num-cell>3 → 0</td></tr><tr><td>他サイト経由</td><td class=num-cell>2 → 4</td><td class=num-cell>2 → 2</td></tr></tbody></table><div style="font-size:11px;color:var(--gray);line-height:1.6;margin-top:8px;">※ フォームの動きは、発生した訪問の数で数えています。フォーム開始にはサイト内検索などの入力も含まれ、自然検索の増加（17→22）は主にその分です。</div></div></div></div>
+  <div class="slide-footer"><span>株式会社コモンウェルスエンジニアーズ様 2026年12月 HP運用月次レポート</span><span>3 / 8</span></div>
+</div>
+<div class="slide content-slide tight">
+  <div class="slide-head"><h2>Google検索での見え方</h2><div class="head-r">2026年12月 HP運用月次レポート</div></div>
+  <div class="slide-body"><div class="insight watch"><div class="ic">🎯</div><div class="txt">検索からのクリックは183→116回（<strong>−36.6%</strong>）でした。減った67回のうち<strong>60回はトップページ</strong>（130→70回）です。社名での検索からのクリックも59→39回に減っています。年末だけの落ち込みではなく、<strong>1日〜25日で比べても154→112回</strong>と減っています。</div></div><div class="two-col"><div><div class="col-title watch"><span class="ic">!</span>「プラント設計ガイド」記事の推移</div><table class="data-table"><thead><tr><th>期間</th><th class=num-cell>クリック</th><th class=num-cell>表示</th><th class=num-cell>順位</th></tr></thead><tbody><tr><td>11月</td><td class=num-cell>4</td><td class=num-cell>1,389</td><td class=num-cell>9.7位</td></tr><tr><td>12月</td><td class=num-cell>0</td><td class=num-cell>517</td><td class=num-cell>10.6位</td></tr></tbody></table><div style="font-size:11px;color:var(--gray);line-height:1.6;margin:8px 0 14px;">11月は上旬に表示が急に増えていました。12月はその増加がなくなり、表示が減っています。12月19日以降は1日2〜7回と、さらに少なくなっています。</div><div class="col-title watch"><span class="ic">!</span>検索キーワード（11月→12月）</div><table class="data-table"><thead><tr><th>キーワード</th><th class=num-cell>クリック</th><th class=num-cell>表示</th><th class=num-cell>12月の順位</th></tr></thead><tbody><tr><td>コモンウェルスエンジニアーズ</td><td class=num-cell>42 → 31</td><td class=num-cell>56 → 44</td><td class=num-cell>1.0位</td></tr><tr><td>株式会社コモンウェルスエンジニアーズ</td><td class=num-cell>17 → 8</td><td class=num-cell>20 → 19</td><td class=num-cell>1.0位</td></tr><tr><td>cec tokyo</td><td class=num-cell>2 → 1</td><td class=num-cell>17 → 13</td><td class=num-cell>3.1位</td></tr><tr><td>commonwealth engineers</td><td class=num-cell>6 → 1</td><td class=num-cell>14 → 14</td><td class=num-cell>28.5位</td></tr><tr><td>プラント設計とは</td><td class=num-cell>2 → 0</td><td class=num-cell>1,010 → 164</td><td class=num-cell>8.0位</td></tr></tbody></table></div><div><div class="col-title watch"><span class="ic">📄</span>ページ別（11月→12月）</div><table class="data-table"><thead><tr><th>ページ</th><th class=num-cell>クリック</th><th class=num-cell>表示</th><th class=num-cell>12月のクリック率</th></tr></thead><tbody><tr><td>トップページ<span class="path-s">/</span></td><td class=num-cell>130 → 70</td><td class=num-cell>452 → 673</td><td class=num-cell>10.4%</td></tr><tr><td>会社案内<span class="path-s">/about/</span></td><td class=num-cell>24 → 22</td><td class=num-cell>303 → 306</td><td class=num-cell>7.2%</td></tr><tr><td>事業内容<span class="path-s">/business/</span></td><td class=num-cell>1 → 5</td><td class=num-cell>186 → 167</td><td class=num-cell>3.0%</td></tr><tr><td>英語版 会社案内<span class="path-s">/en/about/</span></td><td class=num-cell>2 → 5</td><td class=num-cell>180 → 287</td><td class=num-cell>1.7%</td></tr><tr><td>英語版トップページ<span class="path-s">/en/</span></td><td class=num-cell>14 → 3</td><td class=num-cell>206 → 228</td><td class=num-cell>1.3%</td></tr><tr><td>採用情報<span class="path-s">/career/</span></td><td class=num-cell>6 → 1</td><td class=num-cell>155 → 102</td><td class=num-cell>1.0%</td></tr></tbody></table><div class="col-title watch" style="margin-top:16px;"><span class="ic">📱</span>パソコンとスマートフォン</div><table class="data-table"><thead><tr><th>端末</th><th class=num-cell>クリック</th><th class=num-cell>表示</th><th class=num-cell>12月のクリック率</th></tr></thead><tbody><tr><td>パソコン</td><td class=num-cell>143 → 82</td><td class=num-cell>1,093 → 1,451</td><td class=num-cell>5.7%</td></tr><tr><td>スマートフォン</td><td class=num-cell>40 → 33</td><td class=num-cell>1,574 → 876</td><td class=num-cell>3.8%</td></tr></tbody></table><div style="font-size:11px;color:var(--gray);line-height:1.6;margin-top:8px;">※ スマートフォンの表示が減ったのは、主に「プラント設計ガイド」記事の表示が980→221回に減ったためです。12月のクリックは、ほかにタブレットが1回あります。</div></div></div></div>
+  <div class="slide-footer"><span>株式会社コモンウェルスエンジニアーズ様 2026年12月 HP運用月次レポート</span><span>4 / 8</span></div>
+</div>
+<div class="slide content-slide">
+  <div class="slide-head"><h2>12月の評価：良かった点と課題</h2><div class="head-r">2026年12月 HP運用月次レポート</div></div>
+  <div class="slide-body"><div class="two-col"><div><div class="col-title good"><span class="ic">✓</span>良かった点</div><div class="h-card"><div class="icon-wrap">📐</div><div class="body"><div class="h-lbl">CADオペレーター募集の記事がよく見られました</div><div class="h-num"><span class="from">19回</span><span class="arrow">→</span><span class="to">30回</span></div><div class="h-sub">うち国内は18→28回でした</div></div></div><div class="h-card"><div class="icon-wrap">👷</div><div class="body"><div class="h-lbl">キャリア採用の募集記事の閲覧が増えました</div><div class="h-num"><span class="from">17回</span><span class="arrow">→</span><span class="to">21回</span></div><div class="h-sub">うち国内は16→19回でした</div></div></div><div class="h-card"><div class="icon-wrap">📝</div><div class="body"><div class="h-lbl">Bentley Systems セミナーの記事が12月も見られました</div><div class="h-num"><span class="to">30回閲覧</span></div><div class="h-sub">11月16日に公開した記事です。11月は公開後の約半月で24回でした</div></div></div><div class="h-card"><div class="icon-wrap">🌐</div><div class="body"><div class="h-lbl">英語版の採用エントリーページの閲覧が増えました</div><div class="h-num"><span class="from">24回</span><span class="arrow">→</span><span class="to">41回</span></div><div class="h-sub">フィリピン・インド・スウェーデンなど、海外からの閲覧が10→22回に増えました。このページからの送信は4→1件です</div></div></div></div><div><div class="col-title watch"><span class="ic">!</span>課題</div><div class="h-card watch"><div class="icon-wrap">📉</div><div class="body"><div class="h-lbl">検索からのクリックが減りました</div><div class="h-num"><span class="from">183回</span><span class="arrow">→</span><span class="to">116回（−36.6%）</span></div><div class="h-sub">トップページ（130→70回）と、社名での検索（59→39回）の減少が中心です</div></div></div><div class="h-card watch"><div class="icon-wrap">📩</div><div class="body"><div class="h-lbl">フォーム送信が減りました</div><div class="h-num"><span class="from">45件</span><span class="arrow">→</span><span class="to">29件（−35.6%）</span></div><div class="h-sub">Googleの計測です。受信記録（重複を除く）では46→36件で、うち採用エントリーは5→1件でした</div></div></div><div class="h-card watch"><div class="icon-wrap">🗾</div><div class="body"><div class="h-lbl">国内からの訪問が減りました</div><div class="h-num"><span class="from">668件</span><span class="arrow">→</span><span class="to">576件（−13.8%）</span></div><div class="h-sub">自然検索が350→274件と減ったことが主な理由です</div></div></div><div class="h-card watch"><div class="icon-wrap">👥</div><div class="body"><div class="h-lbl">採用情報ページの検索クリックが減りました</div><div class="h-num"><span class="from">6回</span><span class="arrow">→</span><span class="to">1回</span></div><div class="h-sub">検索では平均2.1位に出ていますが、クリックにつながっていません</div></div></div></div></div></div>
+  <div class="slide-footer"><span>株式会社コモンウェルスエンジニアーズ様 2026年12月 HP運用月次レポート</span><span>5 / 8</span></div>
+</div>
+<div class="slide content-slide tight">
+  <div class="slide-head"><h2>12月の特記事項</h2><div class="head-r">2026年12月 HP運用月次レポート</div></div>
+  <div class="slide-body"><div class="two-col"><div><div class="col-title watch"><span class="ic">🤖</span>①中国からの機械的とみられるアクセス</div><svg viewBox="0 0 560 136" style="width:100%;display:block;" role="img" aria-label="12月の日別訪問数"><line x1="0" x2="560" y1="116" y2="116" stroke="#e1e5ee"/><rect x="2.0" y="110.0" width="14.1" height="6.0" fill="#1e3a8a"/><rect x="2.0" y="109.3" width="14.1" height="0.7" fill="#e89a2c"/><text x="9.0" y="131" font-size="11" text-anchor="middle" fill="#5c6478">1日</text><rect x="20.1" y="110.0" width="14.1" height="6.0" fill="#1e3a8a"/><rect x="20.1" y="108.6" width="14.1" height="1.3" fill="#e89a2c"/><rect x="38.1" y="109.8" width="14.1" height="6.2" fill="#1e3a8a"/><rect x="38.1" y="105.8" width="14.1" height="4.0" fill="#e89a2c"/><rect x="56.2" y="109.6" width="14.1" height="6.4" fill="#1e3a8a"/><rect x="56.2" y="106.0" width="14.1" height="3.7" fill="#e89a2c"/><rect x="74.3" y="112.2" width="14.1" height="3.8" fill="#1e3a8a"/><rect x="74.3" y="106.8" width="14.1" height="5.4" fill="#e89a2c"/><rect x="92.3" y="112.8" width="14.1" height="3.2" fill="#1e3a8a"/><rect x="92.3" y="102.3" width="14.1" height="10.5" fill="#e89a2c"/><rect x="110.4" y="111.5" width="14.1" height="4.5" fill="#1e3a8a"/><rect x="110.4" y="107.3" width="14.1" height="4.2" fill="#e89a2c"/><rect x="128.5" y="110.0" width="14.1" height="6.0" fill="#1e3a8a"/><rect x="128.5" y="108.6" width="14.1" height="1.3" fill="#e89a2c"/><text x="135.5" y="131" font-size="11" text-anchor="middle" fill="#5c6478">8日</text><rect x="146.5" y="109.1" width="14.1" height="6.9" fill="#1e3a8a"/><rect x="146.5" y="107.1" width="14.1" height="2.0" fill="#e89a2c"/><rect x="164.6" y="112.7" width="14.1" height="3.3" fill="#1e3a8a"/><rect x="164.6" y="111.7" width="14.1" height="1.0" fill="#e89a2c"/><rect x="182.6" y="110.3" width="14.1" height="5.7" fill="#1e3a8a"/><rect x="182.6" y="109.5" width="14.1" height="0.8" fill="#e89a2c"/><rect x="200.7" y="107.6" width="14.1" height="8.4" fill="#1e3a8a"/><rect x="200.7" y="106.3" width="14.1" height="1.3" fill="#e89a2c"/><rect x="218.8" y="113.3" width="14.1" height="2.7" fill="#1e3a8a"/><rect x="218.8" y="111.2" width="14.1" height="2.2" fill="#e89a2c"/><rect x="236.8" y="111.0" width="14.1" height="5.0" fill="#1e3a8a"/><rect x="236.8" y="110.3" width="14.1" height="0.7" fill="#e89a2c"/><rect x="254.9" y="108.6" width="14.1" height="7.4" fill="#1e3a8a"/><rect x="254.9" y="108.3" width="14.1" height="0.3" fill="#e89a2c"/><text x="261.9" y="131" font-size="11" text-anchor="middle" fill="#5c6478">15日</text><rect x="273.0" y="112.5" width="14.1" height="3.5" fill="#1e3a8a"/><rect x="273.0" y="111.5" width="14.1" height="1.0" fill="#e89a2c"/><rect x="291.0" y="108.1" width="14.1" height="7.9" fill="#1e3a8a"/><rect x="291.0" y="105.8" width="14.1" height="2.3" fill="#e89a2c"/><rect x="309.1" y="112.5" width="14.1" height="3.5" fill="#1e3a8a"/><rect x="309.1" y="111.5" width="14.1" height="1.0" fill="#e89a2c"/><rect x="327.2" y="113.5" width="14.1" height="2.5" fill="#1e3a8a"/><rect x="327.2" y="112.8" width="14.1" height="0.7" fill="#e89a2c"/><rect x="345.2" y="113.3" width="14.1" height="2.7" fill="#1e3a8a"/><rect x="345.2" y="112.3" width="14.1" height="1.0" fill="#e89a2c"/><rect x="363.3" y="112.8" width="14.1" height="3.2" fill="#1e3a8a"/><rect x="363.3" y="107.1" width="14.1" height="5.7" fill="#e89a2c"/><rect x="381.4" y="109.0" width="14.1" height="7.0" fill="#1e3a8a"/><rect x="381.4" y="27.4" width="14.1" height="81.6" fill="#e89a2c"/><text x="388.4" y="131" font-size="11" text-anchor="middle" fill="#5c6478">22日</text><rect x="399.4" y="111.8" width="14.1" height="4.2" fill="#1e3a8a"/><rect x="399.4" y="12.0" width="14.1" height="99.8" fill="#e89a2c"/><rect x="417.5" y="113.2" width="14.1" height="2.8" fill="#1e3a8a"/><rect x="417.5" y="47.3" width="14.1" height="65.9" fill="#e89a2c"/><rect x="435.5" y="112.2" width="14.1" height="3.8" fill="#1e3a8a"/><rect x="435.5" y="22.7" width="14.1" height="89.5" fill="#e89a2c"/><rect x="453.6" y="114.7" width="14.1" height="1.3" fill="#1e3a8a"/><rect x="453.6" y="54.1" width="14.1" height="60.5" fill="#e89a2c"/><rect x="471.7" y="112.2" width="14.1" height="3.8" fill="#1e3a8a"/><rect x="471.7" y="32.9" width="14.1" height="79.3" fill="#e89a2c"/><rect x="489.7" y="111.2" width="14.1" height="4.8" fill="#1e3a8a"/><rect x="489.7" y="65.2" width="14.1" height="46.0" fill="#e89a2c"/><rect x="507.8" y="109.6" width="14.1" height="6.4" fill="#1e3a8a"/><rect x="507.8" y="88.1" width="14.1" height="21.6" fill="#e89a2c"/><rect x="525.9" y="113.3" width="14.1" height="2.7" fill="#1e3a8a"/><rect x="525.9" y="105.6" width="14.1" height="7.7" fill="#e89a2c"/><rect x="543.9" y="110.3" width="14.1" height="5.7" fill="#1e3a8a"/><rect x="543.9" y="104.1" width="14.1" height="6.2" fill="#e89a2c"/><text x="551.0" y="131" font-size="11" text-anchor="end" fill="#5c6478">31日</text><text x="393.4" y="16" font-size="11" text-anchor="end" fill="#2d3344">23日 622件</text></svg><div style="font-size:11px;color:var(--gray);margin:2px 0 8px;"><span style="color:#e89a2c;">■</span> 中国　<span style="color:#1e3a8a;">■</span> それ以外（日別の訪問数）</div><table class="data-table wr"><thead><tr><th>12月の中国からのアクセス</th><th class=num-cell>内容</th></tr></thead><tbody><tr><td>時期</td><td class=num-cell>12月22日〜29日に3,254件が集中</td></tr><tr><td>画面の大きさ</td><td class=num-cell>約9割が同じ大きさ（1280×1200）</td></tr><tr><td>見方</td><td class=num-cell>ページを見て動いた訪問は1%未満、フォーム送信は0件</td></tr></tbody></table><div style="font-size:11px;color:var(--gray);line-height:1.6;margin-top:6px;">※ 人が閲覧した動きとは異なるため、機械による自動アクセスと見ています。送信元や目的は特定できていません。</div></div><div><div class="col-title watch"><span class="ic">👷</span>②採用関連ページの閲覧</div><table class="data-table"><thead><tr><th>ページ</th><th class=num-cell>11月</th><th class=num-cell>12月</th><th class=num-cell>うち国内（12月）</th></tr></thead><tbody><tr><td>キャリア採用の募集記事<span class="path-s">/career-recruitment/</span></td><td class=num-cell>17回</td><td class=num-cell>21回</td><td class=num-cell>19回</td></tr><tr><td>CADオペレーター募集の記事<span class="path-s">/cad-operator-recruitment/</span></td><td class=num-cell>19回</td><td class=num-cell>30回</td><td class=num-cell>28回</td></tr><tr><td>採用エントリー 日本語版<span class="path-s">/entry/</span></td><td class=num-cell>26回</td><td class=num-cell>30回</td><td class=num-cell>29回</td></tr><tr><td>採用エントリー 英語版<span class="path-s">/en/entry/</span></td><td class=num-cell>24回</td><td class=num-cell>41回</td><td class=num-cell>19回</td></tr></tbody></table></div></div></div>
+  <div class="slide-footer"><span>株式会社コモンウェルスエンジニアーズ様 2026年12月 HP運用月次レポート</span><span>6 / 8</span></div>
+</div>
+<div class="slide content-slide">
+  <div class="slide-head"><h2>1月の取り組み</h2><div class="head-r">2026年12月 HP運用月次レポート</div></div>
+  <div class="slide-body"><div class="action-row big"><div class="action-card "><div class="num-badge">1</div><div class="tag">検索</div><div class="title">検索からの訪問を取り戻す</div><ul><li>クリックが減ったトップページと、社名での検索の動きを続けて確認します</li><li>「プラント設計ガイド」記事のタイトルと本文の見直しを検討します</li><li>Bentley Systems セミナーの記事は、まだGoogleに登録されていないため、登録を依頼します</li></ul></div><div class="action-card content"><div class="num-badge">2</div><div class="tag">記事</div><div class="title">記事の公開を再開</div><ul><li>1月から、月2回程度の公開を再開します</li><li>記事のテーマは、こちらから「このような内容はいかがでしょうか」とご提案しながら進めます</li></ul></div><div class="action-card recruit"><div class="num-badge">3</div><div class="tag">採用</div><div class="title">採用情報ページへの<br>検索クリックを増やす</div><ul><li>採用情報ページは検索で平均2.1位に出ていますが、クリックは6→1回に減りました</li><li>検索結果に出るタイトルと説明文の見直し案をお送りします。募集職種や応募方法が伝わる内容にします</li></ul></div></div></div>
+  <div class="slide-footer"><span>株式会社コモンウェルスエンジニアーズ様 2026年12月 HP運用月次レポート</span><span>7 / 8</span></div>
+</div>
+<div class="slide closing">
+  <h2>12月は <span class="accent">検索とフォーム送信</span> が前月を下回りました<br>1月は <span class="accent">検索の改善・記事の再開・採用ページ</span> に取り組みます</h2>
+  <div class="lead">訪問数は、881件（前月844件）、うち国内は576件（前月668件）でした。
+    検索からのクリックは183→116回、フォームの受信記録は46→36件（重複を除く）と減少しました。
+    一方で、CADオペレーター募集の記事や、英語版の採用エントリーページの閲覧は増えています。
+    1月は、検索からの訪問の回復と、記事の公開再開に取り組みます。</div>
+  <div class="signoff"><strong>株式会社 斗（hishaku）</strong><br>HP運用パートナー　／　2027年1月2日</div>
+</div>
+
+<script>
+(function(){
+  function fit(){
+    var w=window.innerWidth, z=1;
+    if(w>900 && w<1312){ z=(w-32)/1280; }
+    document.body.style.zoom = z;
+  }
+  fit(); window.addEventListener('resize',fit);
+})();
+</script>
+</body>
+</html>
